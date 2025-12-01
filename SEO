@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free SEO courses website: Learn SEO from beginner to advanced with comprehensive guides, tutorials, and resources.">
+    <meta name="keywords" content="SEO courses, free SEO training, search engine optimization, digital marketing">
+    <title>Seo Teaching</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: #333; 
+            min-height: 100vh;
+        }
+        header { 
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); 
+            color: white; 
+            padding: 40px 20px; 
+            text-align: center; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        header h1 { 
+            font-family: 'Poppins', sans-serif; 
+            font-size: 3em; 
+            margin: 0; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p { 
+            font-size: 1.2em; 
+            margin: 10px 0 0; 
+            opacity: 0.9;
+        }
+        nav { 
+            background-color: rgba(0,0,0,0.8); 
+            padding: 15px; 
+            text-align: center; 
+            backdrop-filter: blur(10px);
+        }
+        nav a { 
+            color: white; 
+            margin: 0 20px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            transition: color 0.3s ease;
+        }
+        nav a:hover { 
+            color: #00f2fe; 
+            text-decoration: underline;
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: 30px auto; 
+            padding: 30px; 
+            background: rgba(255,255,255,0.95); 
+            border-radius: 15px; 
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1); 
+            backdrop-filter: blur(10px);
+        }
+        .course { 
+            margin-bottom: 30px; 
+            padding: 25px; 
+            border-radius: 10px; 
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .course:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .course h2 { 
+            color: #4facfe; 
+            font-family: 'Poppins', sans-serif; 
+            margin-bottom: 10px;
+        }
+        .course ul { 
+            list-style-type: disc; 
+            margin-left: 20px; 
+            color: #555;
+        }
+        .course p { 
+            line-height: 1.6;
+        }
+        .course a { 
+            color: #4facfe; 
+            text-decoration: none; 
+            font-weight: 600;
+        }
+        .course a:hover { 
+            text-decoration: underline;
+        }
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: rgba(0,0,0,0.8); 
+            color: white; 
+            margin-top: 30px; 
+            backdrop-filter: blur(10px);
+        }
+        @media (max-width: 768px) { 
+            .container { padding: 20px; } 
+            nav a { display: block; margin: 10px 0; } 
+            header h1 { font-size: 2em; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Seo Teaching</h1>
+        <p>Master Search Engine Optimization with our comprehensive, free courses. From basics to advanced strategies, learn everything you need to boost your website's visibility.</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">All Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container" id="home">
+        <h2>Welcome to Free SEO Learning</h2>
+        <p>SEO (Search Engine Optimization) is crucial for online success. Our website offers a complete library of free courses, covering everything from keyword research to technical SEO. Whether you're a beginner or expert, dive in and start optimizing!</p>
+        <p><strong>Why Learn SEO?</strong> Improve search rankings, drive traffic, and grow your business without paid ads.</p>
+    </div>
+    <div class="container" id="courses">
+        <h2>All SEO Courses</h2>
+        <p>Below is a curated list of essential SEO courses. Each includes key topics, objectives, and free resources. Click links to access tutorials.</p>
+        
+        <div class="course">
+            <h2>1. Introduction to SEO</h2>
+            <p><strong>Description:</strong> Perfect for beginners. Learn the basics of how search engines work and why SEO matters.</p>
+            <p><strong>Learning Objectives:</strong> Understand on-page vs. off-page SEO, SERPs, and basic ranking factors.</p>
+            <ul>
+                <li>History of SEO</li>
+                <li>How Google Search Works</li>
+                <li>Basic Tools (e.g., Google Analytics)</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=hF515-0Tduk" target="_blank">YouTube Tutorial</a> | <a href="https://moz.com/beginners-guide-to-seo" target="_blank">Moz Beginner Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>2. Keyword Research and Strategy</h2>
+            <p><strong>Description:</strong> Master finding and using keywords to target the right audience.</p>
+            <p><strong>Learning Objectives:</strong> Use tools like Google Keyword Planner, analyze competition, and build keyword lists.</p>
+            <ul>
+                <li>Long-tail vs. Short-tail Keywords</li>
+                <li>Keyword Difficulty and Volume</li>
+                <li>Tools: Ahrefs, SEMrush Free Trials</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=8L9LW9gN5oA" target="_blank">YouTube Course</a> | <a href="https://ahrefs.com/blog/keyword-research/" target="_blank">Ahrefs Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>3. On-Page SEO Optimization</h2>
+            <p><strong>Description:</strong> Optimize your website's content and structure for better rankings.</p>
+            <p><strong>Learning Objectives:</strong> Improve titles, meta descriptions, headings, and internal linking.</p>
+            <ul>
+                <li>Title Tags and Meta Tags</li>
+                <li>Content Optimization</li>
+                <li>Image Alt Text and URL Structure</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=7LXs3gG1aJc" target="_blank">YouTube Tutorial</a> | <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank">Google SEO Starter Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>4. Off-Page SEO and Link Building</h2>
+            <p><strong>Description:</strong> Build authority through external links and social signals.</p>
+            <p><strong>Learning Objectives:</strong> Understand backlinks, guest posting, and ethical link-building tactics.</p>
+            <ul>
+                <li>Types of Backlinks</li>
+                <li>Link Building Strategies</li>
+                <li>Avoiding Penalties (e.g., Penguin Update)</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=8JcF2T8QJzg" target="_blank">YouTube Course</a> | <a href="https://backlinko.com/link-building" target="_blank">Backlinko Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>5. Technical SEO</h2>
+            <p><strong>Description:</strong> Dive into site speed, mobile-friendliness, and crawlability.</p>
+            <p><strong>Learning Objectives:</strong> Fix issues like broken links, sitemaps, and schema markup.</p>
+            <ul>
+                <li>Site Speed Optimization</li>
+                <li>Mobile SEO</li>
+                <li>XML Sitemaps and Robots.txt</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=ZsHqZgw5F7M" target="_blank">YouTube Tutorial</a> | <a href="https://searchengineland.com/guide/technical-seo" target="_blank">Search Engine Land Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>6. Local SEO</h2>
+            <p><strong>Description:</strong> Optimize for location-based searches, ideal for businesses.</p>
+            <p><strong>Learning Objectives:</strong> Claim Google My Business, manage reviews, and use local keywords.</p>
+            <ul>
+                <li>Google My Business Setup</li>
+                <li>Local Citations</li>
+                <li>Voice Search Optimization</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=7Z8X8X8X8X8" target="_blank">YouTube Course</a> | <a href="https://www.brightlocal.com/learn/local-seo/" target="_blank">BrightLocal Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>7. SEO Analytics and Reporting</h2>
+            <p><strong>Description:</strong> Track performance with tools and interpret data.</p>
+            <p><strong>Learning Objectives:</strong> Use Google Analytics, Search Console, and create reports.</p>
+            <ul>
+                <li>Setting Up Tracking</li>
+                <li>Key Metrics (CTR, Bounce Rate)</li>
+                <li>A/B Testing</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=9kRZ8fR4r4E" target="_blank">YouTube Tutorial</a> | <a href="https://analytics.google.com/analytics/academy/" target="_blank">Google Analytics Academy</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>8. Advanced SEO Strategies</h2>
+            <p><strong>Description:</strong> For pros: E-A-T, AI in SEO, and algorithm updates.</p>
+            <p><strong>Learning Objectives:</strong> Stay ahead of Google updates like BERT and Core Web Vitals.</p>
+            <ul>
+                <li>E-A-T (Expertise, Authoritativeness, Trustworthiness)</li>
+                <li>AI and Machine Learning in SEO</li>
+                <li>International SEO</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=5p5Eeh9DsOA" target="_blank">YouTube Course</a> | <a href="https://searchengineland.com/seo" target="_blank">Search Engine Land Advanced Tips</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>9. SEO for E-Commerce</h2>
+            <p><strong>Description:</strong> Tailored for online stores: Product pages, reviews, and conversions.</p>
+            <p><strong>Learning Objectives:</strong> Optimize product listings and use schema for rich snippets.</p>
+            <ul>
+                <li>Product Schema Markup</li>
+                <li>Category Page Optimization</li>
+                <li>SEO for Shopify/WooCommerce</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=8L9LW9gN5oA" target="_blank">YouTube Tutorial</a> | <a href="https://www.shopify.com/blog/seo" target="_blank">Shopify SEO Guide</a></p>
+        </div>
+        
+        <div class="course">
+            <h2>10. SEO Ethics and Future Trends</h2>
+            <p><strong>Description:</strong> Learn white-hat techniques and emerging trends like voice SEO.</p>
+            <p><strong>Learning Objectives:</strong> Avoid black-hat tactics and prepare for future changes.</p>
+            <ul>
+                <li>Ethical SEO Practices</li>
+                <li>Voice and Visual Search</li>
+                <li>SEO in 2024+</li>
+            </ul>
+            <p><strong>Free Resources:</strong> <a href="https://www.youtube.com/watch?v=hF515-0Tduk" target="_blank">YouTube Course</a> | <a href="https://moz.com/blog/seo-trends" target="_blank">Moz Trends Report</a></p>
+        </div>
+    </div>
+    <div class="container" id="resources">
+        <h2>Additional Free Resources</h2>
+        <ul>
+            <li><a href="https://www.google.com/webmasters/" target="_blank">Google Webmasters</a> - Official tools and guides.</li>
+            <li><a href="https://www.semrush.com/academy/" target="_blank">SEMrush Academy</a> - Free courses and webinars.</li>
+            <li><a href="https://www.coursera.org/courses?query=seo" target="_blank">Coursera</a> - Free SEO courses from universities.</li>
+        </ul>
+    </div>
+    <div class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions? Email us at free-seo-hub@example.com or join our community forum.</p>
+    </div>
+    <footer>
+        <p>&copy; 2023 Seo Teaching. All rights reserved. Built with love for learners.</p>
+    </footer>
+    <script>
+        // Simple JS for smooth scrolling (optional enhancement)
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
+
